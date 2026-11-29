@@ -101,47 +101,6 @@
       ]
     },
     {
-      "id": "aspirador-po",
-      "name": "Aspirador de pó — 110 V",
-      "description": "Aspirador Electrolux STK12 preto, portátil e vertical, de 1100 W. Escolher a versão 110 V para cuidar do nosso cantinho.",
-      "category": "Lavanderia",
-      "images": [
-        {
-          "src": "./assets/gifts/aspirador-po/01.jpg",
-          "alt": "Aspirador Electrolux STK12 preto 110 V — foto 1",
-          "sourceUrl": "https://a-static.mlcdn.com.br/800x800/aspirador-de-po-vertical-1100w-stk12-electrolux-2-em-1/magazineluiza/021499100/10e3e4f4b996742d8693160730706206.jpg"
-        },
-        {
-          "src": "./assets/gifts/aspirador-po/02.jpg",
-          "alt": "Aspirador Electrolux STK12 preto 110 V — foto 2",
-          "sourceUrl": "https://a-static.mlcdn.com.br/800x800/aspirador-de-po-vertical-1100w-stk12-electrolux-2-em-1/magazineluiza/021499100/c5b7d547e552badadd9fc9ce80ab0fc3.jpg"
-        },
-        {
-          "src": "./assets/gifts/aspirador-po/03.jpg",
-          "alt": "Aspirador Electrolux STK12 preto em modo portátil, com bocal para cantos e frestas",
-          "sourceUrl": "https://electrolux.vteximg.com.br/arquivos/ids/281866/Vacuum_Cleaner_STK12_HepaFilter_Electrolux_Portuguese-4500x4500.jpg?v=638905372276900000"
-        }
-      ],
-      "links": [
-        {
-          "label": "Buscar na Amazon",
-          "url": "https://www.amazon.com.br/s?k=aspirador+Electrolux+STK12+110V"
-        },
-        {
-          "label": "Buscar no Mercado Livre",
-          "url": "https://lista.mercadolivre.com.br/aspirador-electrolux-stk12-110v"
-        },
-        {
-          "label": "Buscar na Shopee",
-          "url": "https://shopee.com.br/search?keyword=aspirador+Electrolux+STK12+110V"
-        },
-        {
-          "label": "Magazine Luiza",
-          "url": "https://clube.magazineluiza.com.br/meliuz/aspirador-de-po-vertical-1100w-stk12-electrolux-2-em-1/p/021499100/ep/apdv/"
-        }
-      ]
-    },
-    {
       "id": "escorredor-louca",
       "name": "Escorredor de louça com bandeja",
       "description": "Escorredor para 14 pratos, com espaço para copos e talheres e bandeja para recolher a água. Para deixar a pia organizada depois das refeições.",
