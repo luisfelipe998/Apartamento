@@ -1041,37 +1041,6 @@
       ]
     },
     {
-      "id": "pa-lixo-articulada",
-      "name": "Pá de lixo articulada",
-      "description": "Pá de lixo Noviça Bettanin verde, com cabo articulado. Uma ajuda prática para recolher a sujeira e cuidar do nosso cantinho.",
-      "category": "Lavanderia",
-      "images": [
-        {
-          "src": "./assets/gifts/pa-lixo-articulada/01.jpg",
-          "alt": "Pá de lixo Noviça Bettanin verde com cabo articulado, em uso na limpeza do piso",
-          "sourceUrl": "https://http2.mlstatic.com/D_822047-MLA105887416993_012026-O.jpg"
-        }
-      ],
-      "links": [
-        {
-          "label": "Buscar na Amazon",
-          "url": "https://www.amazon.com.br/s?k=pa%20lixo%20Novica%20Bettanin%20cabo%20articulado%20verde"
-        },
-        {
-          "label": "Mercado Livre",
-          "url": "https://produto.mercadolivre.com.br/MLB-7900251072-pa-de-lixo-com-cabo-articulado-novica-bettanin-cor-verde-_JM"
-        },
-        {
-          "label": "Buscar na Shopee",
-          "url": "https://shopee.com.br/search?keyword=pa%20lixo%20Novica%20Bettanin%20cabo%20articulado%20verde"
-        },
-        {
-          "label": "Buscar na Magazine Luiza",
-          "url": "https://www.magazineluiza.com.br/busca/pa+lixo+Novica+Bettanin+cabo+articulado+verde/"
-        }
-      ]
-    },
-    {
       "id": "organizadores-prateleira",
       "name": "Kit de prateleiras organizadoras",
       "description": "Kit com duas prateleiras organizadoras de aço aramado branco, de 42 cm, com pés antiderrapantes. Para aproveitar o espaço dos armários e acomodar os utensílios da nossa cozinha.",
